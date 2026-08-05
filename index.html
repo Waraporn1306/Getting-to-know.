@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Getting to Know 😊</title>
+<style>
+:root{--bg1:#fff6f8;--bg2:#f5f0ff;--card:#ffffff;--text:#342f36;--muted:#776f78;--accent:#3b333b;--soft:#fbf7fa;--border:#eee6ec}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:linear-gradient(135deg,var(--bg1),var(--bg2));color:var(--text);min-height:100vh}.wrap{max-width:650px;margin:0 auto;padding:24px 16px 56px}.card{background:var(--card);border:1px solid rgba(0,0,0,.04);border-radius:28px;padding:28px;box-shadow:0 14px 42px rgba(75,49,73,.11);margin:16px 0}.page{display:none}.page.active{display:block}.emoji{font-size:52px;line-height:1}.title{font-size:30px;margin:12px 0 10px}.sub{color:var(--muted);line-height:1.6}.btn{width:100%;border:0;border-radius:16px;padding:15px 18px;font-size:17px;font-weight:700;background:var(--accent);color:#fff;cursor:pointer;margin-top:20px}.btn.secondary{background:#f1ebf0;color:var(--text)}.question{padding:22px 0;border-top:1px solid var(--border)}.question:first-of-type{border-top:0}.question h2{font-size:19px;line-height:1.45;margin:0 0 14px}.option{display:flex;align-items:flex-start;gap:10px;background:var(--soft);border:1px solid var(--border);border-radius:15px;padding:13px 14px;margin:9px 0;cursor:pointer;transition:.15s}.option:hover{background:#fff0f5;transform:translateY(-1px)}.option input{margin-top:3px}.progress{height:10px;background:#eee8ed;border-radius:999px;overflow:hidden;margin:18px 0 8px}.bar{height:100%;width:0;background:var(--accent);transition:width .45s ease}.loading-line{min-height:28px;font-weight:650;margin-top:12px}.tiny{font-size:13px;color:var(--muted)}.result{text-align:center}.reward{font-size:27px;font-weight:800;margin:14px 0}.terms{text-align:left;background:var(--soft);border:1px solid var(--border);border-radius:16px;padding:16px;margin-top:20px;line-height:1.75}.status{margin-top:16px;font-size:14px;color:var(--muted)}.status.ok{color:#2d6a4f}.status.warn{color:#8a5a00}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="card page active" id="p1">
+    <div class="emoji">👑</div><h1 class="title">Hello, Mr Queen 😊</h1>
+    <div class="sub">It’s Nam Aoy here.<br><br>Are you ready?</div>
+    <button class="btn next" data-next="p2">I’m ready →</button>
+  </section>
+
+  <section class="card page" id="p2">
+    <div class="emoji">🤫</div><h1 class="title">Don’t laugh, okay?</h1>
+    <div class="sub">I’m being very serious about this.<br>…Probably. 😂</div>
+    <button class="btn next" data-next="p3">Okay, I promise →</button>
+  </section>
+
+  <section class="card page" id="p3">
+    <div class="emoji">🙈</div><h1 class="title">I’m actually a little shy.</h1>
+    <div class="sub">I’ve never done anything like this before.<br>So please be nice to me 😂</div>
+    <button class="btn next" data-next="p4">Keep going →</button>
+  </section>
+
+  <section class="card page" id="p4">
+    <div class="emoji">💌</div><h1 class="title">But it’s kinda cute…</h1>
+    <div class="sub">…right? 😂</div>
+    <button class="btn next" data-next="intro">Okay, let’s see →</button>
+  </section>
+
+  <section class="card page" id="intro">
+    <div class="emoji">😊</div><h1 class="title">Getting to Know</h1>
+    <div class="sub">A very serious psychological test.<br>Definitely not an excuse to get to know you better. 😂</div>
+    <button class="btn next" data-next="quiz">Let’s go →</button>
+  </section>
+
+  <form class="card page" id="quiz">
+    <h1 class="title">Getting to Know 😊</h1>
+    <div class="sub">Answer honestly. I may or may not judge you. 👀</div>
+
+    <div class="question"><h2>1. When you’re tired from work, what do you usually want to do?</h2>
+      <label class="option"><input type="radio" name="q1" value="Stay home and recharge" required>🛋️ Stay home and recharge</label>
+      <label class="option"><input type="radio" name="q1" value="Go out with friends">🍻 Go out with friends</label>
+      <label class="option"><input type="radio" name="q1" value="Do something active">🏃 Do something active</label>
+      <label class="option"><input type="radio" name="q1" value="Find someone to talk to">👀 Find someone to talk to</label>
+    </div>
+
+    <div class="question"><h2>2. If you suddenly had 3 free days with no plans, what would you choose?</h2>
+      <label class="option"><input type="radio" name="q2" value="Travel somewhere" required>✈️ Travel somewhere</label>
+      <label class="option"><input type="radio" name="q2" value="Stay in bed all day">🛌 Stay in bed all day</label>
+      <label class="option"><input type="radio" name="q2" value="Eat my way through the weekend">🍜 Eat my way through the weekend</label>
+      <label class="option"><input type="radio" name="q2" value="Depends who I’m with">🤷 Depends who I’m with</label>
+    </div>
+
+    <div class="question"><h2>3. What do you think matters most in a relationship?</h2>
+      <label class="option"><input type="radio" name="q3" value="Trust" required>❤️ Trust</label>
+      <label class="option"><input type="radio" name="q3" value="Communication">💬 Communication</label>
+      <label class="option"><input type="radio" name="q3" value="Having fun together">😂 Having fun together</label>
+      <label class="option"><input type="radio" name="q3" value="Personal space">🧘 Personal space</label>
+      <label class="option"><input type="radio" name="q3" value="Good food… obviously">🍜 Good food… obviously</label>
+    </div>
+
+    <div class="question"><h2>4. If something bothers you in a relationship, what do you usually do?</h2>
+      <label class="option"><input type="radio" name="q4" value="Talk about it directly" required>🗣️ Talk about it directly</label>
+      <label class="option"><input type="radio" name="q4" value="Take some time first">🧘 Take some time first</label>
+      <label class="option"><input type="radio" name="q4" value="Pretend I’m fine and think about it later">😂 Pretend I’m fine and think about it later</label>
+      <label class="option"><input type="radio" name="q4" value="Run away from the problem">🏃 Run away from the problem</label>
+    </div>
+
+    <div class="question"><h2>5. What makes you feel close to someone?</h2>
+      <label class="option"><input type="radio" name="q5" value="Talking about everything" required>💬 Talking about everything</label>
+      <label class="option"><input type="radio" name="q5" value="Laughing together">😂 Laughing together</label>
+      <label class="option"><input type="radio" name="q5" value="Sharing food and everyday moments">🍜 Sharing food and everyday moments</label>
+      <label class="option"><input type="radio" name="q5" value="Being comfortable in silence">🤍 Being comfortable in silence</label>
+    </div>
+
+    <div class="question"><h2>6. Do you believe in chemistry between two people? 👀</h2>
+      <label class="option"><input type="radio" name="q6" value="Yes, you just feel it" required>❤️ Yes, you just feel it</label>
+      <label class="option"><input type="radio" name="q6" value="Maybe">🤔 Maybe</label>
+      <label class="option"><input type="radio" name="q6" value="I need time to know someone">🧠 I need time to know someone</label>
+      <label class="option"><input type="radio" name="q6" value="I need scientific evidence">😂 I need scientific evidence</label>
+    </div>
+
+    <div class="question"><h2>7. If the person you like is very funny, what would you do?</h2>
+      <label class="option"><input type="radio" name="q7" value="Laugh with her" required>😂 Laugh with her</label>
+      <label class="option"><input type="radio" name="q7" value="Tell her to stop">🙄 Tell her to stop</label>
+      <label class="option"><input type="radio" name="q7" value="Secretly love it">❤️ Secretly love it</label>
+      <label class="option"><input type="radio" name="q7" value="Run before it gets worse">🏃 Run before it gets worse</label>
+    </div>
+
+    <div class="question"><h2>8. Do you prefer to make the first move, or be the one getting chased? 😏</h2>
+      <label class="option"><input type="radio" name="q8" value="I like to make the first move" required>😏 I like to make the first move</label>
+      <label class="option"><input type="radio" name="q8" value="I like being chased">😌 I like being chased</label>
+      <label class="option"><input type="radio" name="q8" value="Depends who it is">👀 Depends who it is</label>
+      <label class="option"><input type="radio" name="q8" value="I’m too shy for both">😂 I’m too shy for both</label>
+    </div>
+
+    <div class="question"><h2>9. What’s the best way to get to know someone?</h2>
+      <label class="option"><input type="radio" name="q9" value="Keep texting for another 2 months" required>💬 Keep texting for another 2 months</label>
+      <label class="option"><input type="radio" name="q9" value="Stalk their Instagram">👀 Stalk their Instagram</label>
+      <label class="option"><input type="radio" name="q9" value="Have a drink together">🍸 Have a drink together</label>
+      <label class="option"><input type="radio" name="q9" value="Go for drinks and see what happens">🥂 Go for drinks and see what happens</label>
+    </div>
+
+    <div class="question"><h2>10. So… who’s going to ask who out for drinks? 👀🍸</h2>
+      <label class="option"><input type="radio" name="q10" value="You ask me" required>😌 You ask me</label>
+      <label class="option"><input type="radio" name="q10" value="I’ll ask you">😏 I’ll ask you</label>
+      <label class="option"><input type="radio" name="q10" value="Let’s both pretend we’re not asking">😂 Let’s both pretend we’re not asking</label>
+      <label class="option"><input type="radio" name="q10" value="It’s just drinks… don’t make it weird">🍸 It’s just drinks… don’t make it weird 😂</label>
+    </div>
+
+    <button class="btn" type="submit">Submit my very important answers 💅</button>
+  </form>
+
+  <section class="card page" id="loading">
+    <div class="emoji">🧠</div><h1 class="title">Psychology Mode: ON</h1>
+    <div class="progress"><div class="bar" id="bar"></div></div>
+    <div class="loading-line" id="loadingText">Analyzing...</div>
+    <div class="tiny" id="pct">0%</div>
+  </section>
+
+  <section class="card page result" id="result">
+    <div class="emoji">🎉</div><h1 class="title">Congratulations!</h1>
+    <div class="sub">You have officially earned...</div>
+    <div class="reward">🍸 One Drink with Nam Aoy</div>
+    <div class="sub"><b>Status:</b> Ready to claim<br><b>Expires:</b> Hopefully not anytime soon. 😂</div>
+    <div class="terms"><b>Terms & Conditions</b><br>• One drink minimum.<br>• Bad jokes included for free.<br>• Good conversation highly recommended.<br>• No pressure. Just good vibes.<br>• No refunds. 😂</div>
+    <div class="status" id="emailStatus">Sending your answers to Nam Aoy… 👀</div>
+    <a class="btn secondary" id="fallback" style="display:none;text-decoration:none" href="#">Send answers manually</a>
+  </section>
+</div>
+<script>
+const recipient='warapornkongthongon@gmail.com';
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('.next').forEach(b=>b.addEventListener('click',()=>show(b.dataset.next)));
+
+const steps=[
+  [14,'Analyzing...'],
+  [35,'Thinking...'],
+  [58,'Thinking harder...'],
+  [82,'Actually... I have no idea what I’m doing. 😂'],
+  [100,"Let's just go for a drink. 🍸😂"]
+];
+
+function buildSummary(fd){
+  const labels=[
+    'When tired from work','3 free days','Most important in a relationship','When something bothers him','What creates closeness','Belief in chemistry','If the person he likes is funny','First move or being chased','Best way to get to know someone','Who asks who out for drinks'
+  ];
+  return labels.map((l,i)=>`${i+1}. ${l}: ${fd.get('q'+(i+1))}`).join('\n');
+}
+
+async function sendAnswers(fd){
+  const status=document.getElementById('emailStatus');
+  const fallback=document.getElementById('fallback');
+  const summary=buildSummary(fd);
+  fallback.href='mailto:'+recipient+'?subject='+encodeURIComponent('Mr Queen’s Getting to Know answers 😂')+'&body='+encodeURIComponent(summary);
+  try{
+    const payload={
+      _subject:'Mr Queen’s Getting to Know answers 😂',
+      _template:'table',
+      message:summary,
+      q1:fd.get('q1'),q2:fd.get('q2'),q3:fd.get('q3'),q4:fd.get('q4'),q5:fd.get('q5'),
+      q6:fd.get('q6'),q7:fd.get('q7'),q8:fd.get('q8'),q9:fd.get('q9'),q10:fd.get('q10')
+    };
+    const res=await fetch('https://formsubmit.co/ajax/'+recipient,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)});
+    if(!res.ok) throw new Error('Send failed');
+    status.textContent='Your answers have been safely delivered to Nam Aoy. Too late to change them now. 😂';
+    status.classList.add('ok');
+  }catch(e){
+    status.textContent='Automatic delivery needs one more click. Send them before you change your mind 😂';
+    status.classList.add('warn');
+    fallback.style.display='block';
+  }
+}
+
+document.getElementById('quiz').addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(!e.currentTarget.reportValidity()) return;
+  const fd=new FormData(e.currentTarget);
+  show('loading');
+  const bar=document.getElementById('bar'),text=document.getElementById('loadingText'),pct=document.getElementById('pct');
+  for(const [n,t] of steps){await new Promise(r=>setTimeout(r,700));bar.style.width=n+'%';text.textContent=t;pct.textContent=n+'%';}
+  await new Promise(r=>setTimeout(r,850));
+  show('result');
+  sendAnswers(fd);
+});
+</script>
+</body>
+</html>
